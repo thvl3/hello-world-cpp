@@ -19,8 +19,15 @@ Language: C++ (C++17), standard library only.
 - [GitHub Docs](https://docs.github.com/en)
 - [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
+# Build & Run
+
+```sh
+make run     # compile and run
+make         # compile only
+make clean   # remove the binary
+```
+
 # Future Work
 
-- Add a Makefile so the build step is one command.
 - Accept a name argument and greet it (`./hello Ethan`).
 - Add a unit test to practice C++ testing frameworks.
